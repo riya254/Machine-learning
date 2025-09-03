@@ -1,0 +1,15 @@
+Support Vector Machine, or SVM, is a machine learning algorithm mainly used for classification.
+
+It tries to find the best boundary (called a hyperplane) that separates different classes of data points.
+
+The goal is not just to separate, but to separate with the largest possible margin.
+That means, the boundary should be as far away as possible from the closest points of each class — these closest points are called support vectors.
+
+If the data is not linearly separable, SVM uses something called the kernel trick to map the data into a higher dimension where it becomes easier to separate.”
+
+Imagine you have red apples and green apples placed on a table.
+You want to draw a line that separates red apples from green apples.
+	• A bad classifier might draw a line too close to the apples, so it could misclassify.
+	• SVM finds the line that is as far as possible from both red and green apples.
+	• The apples that are closest to the line are the support vectors.
+If apples are mixed in a complex way, SVM can bend the line into a curve using a kernel function.”
